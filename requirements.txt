@@ -1,0 +1,10 @@
+streamlit
+pandas
+folium
+streamlit-folium
+geopy
+gspread
+oauth2client
+requests
+google-generativeai>=0.7.0
+urllib3
